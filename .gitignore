@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv_build/
+
+# Build artifacts
+dist/
+build/
+*.spec
+
+# Obfuscation and temp
+obf_dist/
+windows_obf_package.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
